@@ -1,37 +1,571 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Winterhaven – Adventskalender</title><style>
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(#080f2055,#080f2099),url("Background.png") center/cover fixed,radial-gradient(ellipse at top,#24435b,#080f20 70%);color:#f4e7cc;font:16px system-ui;min-height:100vh}main{max-width:900px;margin:auto;padding:32px 18px;text-align:center}h1{font:clamp(36px,7vw,72px) Georgia;margin:12px 0;letter-spacing:3px;color:#f2d399;text-shadow:0 0 24px #e9b76b55}small{letter-spacing:3px;color:#d7b77d}p{line-height:1.6}#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:30px 0}.door{aspect-ratio:1.15;border:1px solid #a78c58;border-radius:12px;background:linear-gradient(145deg,#254657,#142438);color:#f5dfb0;cursor:pointer;box-shadow:inset 0 0 20px #0004,0 4px 12px #0004;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}.door:nth-child(3n){background:linear-gradient(145deg,#254b47,#122d32)}.door[data-n="24"]{background:linear-gradient(145deg,#70404b,#352034)}.door:hover{transform:translateY(-3px);border-color:#ffe5aa}.door strong{font:clamp(25px,5vw,46px) Georgia}.door span{font-size:12px}dialog{background:#142638;color:#f4e7cc;border:1px solid #d1ae70;border-radius:18px;padding:28px;width:min(90vw,550px);text-align:center}dialog::backdrop{background:#030812cc}button,a{font:inherit}button.action,a.action{display:inline-block;background:#d8b879;color:#14202d;border:0;border-radius:8px;padding:10px 18px;cursor:pointer;text-decoration:none;margin:8px}#task{white-space:pre-wrap;text-align:left;overflow-wrap:anywhere}#picture{max-width:100%;max-height:300px;border-radius:10px}footer{color:#a8b9c9;font-size:13px}.snow{position:fixed;top:-20px;pointer-events:none;color:#fff;animation:fall linear infinite;opacity:.5}@keyframes fall{to{transform:translateY(110vh) rotate(180deg)}}@media(prefers-reduced-motion:reduce){.snow{display:none}}@media(max-width:450px){#grid{gap:7px}.door{aspect-ratio:1}.door span{font-size:10px}}
-[hidden]{display:none!important}#description,#conditions,#gift,#task{white-space:pre-wrap;text-align:left;overflow-wrap:anywhere}#type{color:#d7b77d}dialog{max-height:90vh;overflow:auto}footer,#status{ text-shadow:0 1px 5px #000,0 1px 5px #000}
-</style><main><small>WAREHOUSE 13 · NEON RELICS</small><h1>NEON CHRISTMAS</h1><p>❄ Winterhaven · Adventskalender 2026 ❄</p><p id="status" aria-live="polite"></p><div id="grid"></div><footer>1.–24. Dezember 2026 · Türchen verfügbar bis 28. Februar 2027<br>Belohnungen werden über Discord beantragt.</footer></main><dialog id="modal"><h2 id="heading"></h2><p id="type" hidden></p><img id="picture" hidden alt="Illustration zum Türchen"><p id="description" hidden></p><p id="task" hidden></p><p id="conditions" hidden></p><p id="gift" hidden></p><p id="reward" hidden></p><a id="discord" class="action" hidden target="_blank" rel="noopener">Zu Discord</a><form method="dialog"><button class="action">Schließen</button></form></dialog><script>
-const order=[7,19,3,12,24,1,16,9,5,21,14,2,18,10,23,6,15,4,20,11,8,22,13,17];let config={discord:'',doors:{}};const $=id=>document.getElementById(id);const date=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Vienna',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());const unlocked=n=>date()>='2026-12-'+String(n).padStart(2,'0')&&date()<='2027-02-28';function render(){ $('grid').replaceChildren();$('status').textContent=date()<'2026-12-01'?'Die ersten Türchen öffnen sich am 1. Dezember.':date()>'2027-02-28'?'Das Winterevent ist beendet.':'Entdecke deine täglichen Überraschungen!';for(const n of order){let b=document.createElement('button');b.className='door';b.dataset.n=n;b.setAttribute('aria-label','Türchen '+n+(unlocked(n)?' verfügbar':' gesperrt'));b.innerHTML='<span>✧</span><strong>'+n+'</strong><span>'+(unlocked(n)?'🎁 Öffnen':'🔒 Gesperrt')+'</span>';b.onclick=()=>openDoor(n);$('grid').append(b)}}function showField(id,value,prefix=''){
-  const el=$(id); const present=value!=null&&String(value).trim()!=='';
-  el.textContent=present?prefix+String(value):''; el.hidden=!present;
+
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Winterhaven – Adventskalender</title>
+
+<style>
+* {
+    box-sizing: border-box;
 }
-function openDoor(n){
-  const d=config.doors?.[n]||{};
-  $('heading').textContent='Türchen '+n;
-  for(const id of ['type','description','task','conditions','gift','reward'])showField(id,'');
-  $('picture').hidden=true; $('picture').removeAttribute('src');
-  $('discord').hidden=true; $('discord').removeAttribute('href');
-  if(!unlocked(n)){
-    showField('task',date()>'2027-02-28'?'Das Event ist beendet.':'Dieses Türchen öffnet sich am '+n+'. Dezember 2026.');
-  }else if(!['title','description','task','gift','reward','image'].some(k=>d[k]!=null&&String(d[k]).trim()!=='')){
-    showField('task','Der Inhalt wurde noch nicht veröffentlicht. Schau später wieder vorbei.');
-  }else{
-    if(d.title)$('heading').textContent+=' · '+d.title;
-    showField('type',d.type);
-    showField('description',d.description);
-    showField('task',d.task);
-    showField('conditions',d.conditions,'Teilnahmebedingungen: ');
-    showField('gift',d.gift,'🎁 Geschenk: ');
-    if(d.reward!=null&&String(d.reward).trim()!==''&&Number.isFinite(Number(d.reward))&&Number(d.reward)>0)showField('reward',d.reward,'🎁 '),$('reward').textContent+=' Winter Tokens';
-    if(typeof d.image==='string'&&d.image.trim()){
-      try{const url=new URL(d.image,document.baseURI);if(['http:','https:'].includes(url.protocol)){$('picture').src=url.href;$('picture').hidden=false}}catch{}
+
+body {
+    margin: 0;
+    background:
+        linear-gradient(#080f2055,#080f2099),
+        url("Background.png") center/cover fixed,
+        radial-gradient(ellipse at top,#24435b,#080f20 70%);
+    color: #f4e7cc;
+    font: 16px system-ui;
+    min-height: 100vh;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 32px 18px;
+    text-align: center;
+}
+
+h1 {
+    font: clamp(36px,7vw,72px) Georgia;
+    margin: 12px 0;
+    letter-spacing: 3px;
+    color: #f2d399;
+    text-shadow: 0 0 24px #e9b76b55;
+}
+
+small {
+    letter-spacing: 3px;
+    color: #d7b77d;
+}
+
+p {
+    line-height: 1.6;
+}
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.door {
+    aspect-ratio: 1.15;
+    border: 1px solid #a78c58;
+    border-radius: 12px;
+    background: linear-gradient(145deg,#254657,#142438);
+    color: #f5dfb0;
+    cursor: pointer;
+    box-shadow: inset 0 0 20px #0004,0 4px 12px #0004;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.door:nth-child(3n) {
+    background: linear-gradient(145deg,#254b47,#122d32);
+}
+
+.door[data-n="24"] {
+    background: linear-gradient(145deg,#70404b,#352034);
+}
+
+.door:hover {
+    transform: translateY(-3px);
+    border-color: #ffe5aa;
+}
+
+.door strong {
+    font: clamp(25px,5vw,46px) Georgia;
+}
+
+.door span {
+    font-size: 12px;
+}
+
+dialog {
+    background: #142638;
+    color: #f4e7cc;
+    border: 1px solid #d1ae70;
+    border-radius: 18px;
+    padding: 28px;
+    width: min(90vw,550px);
+    max-height: 90vh;
+    overflow: auto;
+    text-align: center;
+}
+
+dialog::backdrop {
+    background: #030812cc;
+}
+
+button,a {
+    font: inherit;
+}
+
+button.action,a.action {
+    display: inline-block;
+    background: #d8b879;
+    color: #14202d;
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 18px;
+    cursor: pointer;
+    text-decoration: none;
+    margin: 8px;
+}
+
+#description,
+#conditions,
+#gift,
+#task {
+    white-space: pre-wrap;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+#type {
+    color: #d7b77d;
+}
+
+#picture {
+    display: block;
+    max-width: min(100%,200px);
+    max-height: 200px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    margin: 0 auto;
+}
+
+#pictureLink {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 12px auto;
+    color: #d7b77d;
+    text-decoration: none;
+}
+
+#pictureLink span {
+    display: block;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+#pictureLink:focus-visible {
+    outline: 2px solid #f2d399;
+    outline-offset: 4px;
+}
+
+footer {
+    color: #a8b9c9;
+    font-size: 13px;
+}
+
+footer,#status {
+    text-shadow: 0 1px 5px #000,0 1px 5px #000;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.snow {
+    position: fixed;
+    top: -20px;
+    pointer-events: none;
+    color: #fff;
+    animation: fall linear infinite;
+    opacity: .5;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(180deg);
     }
-    const link=d.discord===false?'':(d.discord||config.discord);
-    if(/^https:\/\//i.test(link||'')){$('discord').href=link;$('discord').hidden=false}
-  }
-  $('modal').showModal();
 }
-$('picture').addEventListener('error',()=>{$('picture').hidden=true});
-fetch('tasks.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(c=>{config=c;render()}).catch(()=>render());render();setInterval(render,60000);for(let i=0;i<24;i++){let s=document.createElement('span');s.className='snow';s.textContent='❄';s.style.left=(i*37%100)+'%';s.style.animationDuration=(9+i%8)+'s';s.style.animationDelay=(-i*1.3)+'s';s.style.fontSize=(8+i%12)+'px';document.body.append(s)}
-</script></html>
+
+@media(prefers-reduced-motion:reduce) {
+    .snow {
+        display: none;
+    }
+}
+
+@media(max-width:450px) {
+    #grid {
+        gap: 7px;
+    }
+
+    .door {
+        aspect-ratio: 1;
+    }
+
+    .door span {
+        font-size: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main>
+
+    <small>WAREHOUSE 13 · NEON RELICS</small>
+
+    <h1>NEON CHRISTMAS</h1>
+
+    <p>❄ Winterhaven · Adventskalender 2026 ❄</p>
+
+    <p id="status" aria-live="polite"></p>
+
+    <div id="grid"></div>
+
+    <footer>
+        1.–24. Dezember 2026 · Türchen verfügbar bis 28. Februar 2027
+        <br>
+        Belohnungen werden über Discord beantragt.
+    </footer>
+
+</main>
+
+<dialog id="modal">
+
+    <h2 id="heading"></h2>
+
+    <p id="type" hidden></p>
+
+    <a id="pictureLink"
+       hidden
+       target="_blank"
+       rel="noopener"
+       aria-label="Originalbild in neuem Tab öffnen">
+
+        <img id="picture"
+             hidden
+             alt="Illustration zum Türchen">
+
+        <span>🔍 Bild vergrößern / speichern</span>
+
+    </a>
+
+    <p id="description" hidden></p>
+
+    <p id="task" hidden></p>
+
+    <p id="conditions" hidden></p>
+
+    <p id="gift" hidden></p>
+
+    <p id="reward" hidden></p>
+
+    <a id="discord"
+       class="action"
+       hidden
+       target="_blank"
+       rel="noopener">
+        Zu Discord
+    </a>
+
+    <form method="dialog">
+        <button class="action">Schließen</button>
+    </form>
+
+</dialog>
+
+<script>
+
+const order = [
+    7,19,3,12,24,1,16,9,
+    5,21,14,2,18,10,23,6,
+    15,4,20,11,8,22,13,17
+];
+
+let config = {
+    discord: '',
+    doors: {}
+};
+
+const $ = id => document.getElementById(id);
+
+const date = () =>
+    new Intl.DateTimeFormat('sv-SE', {
+        timeZone: 'Europe/Vienna',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit'
+    }).format(new Date());
+
+const unlocked = n =>
+    date() >= '2026-12-' + String(n).padStart(2,'0')
+    && date() <= '2027-02-28';
+
+
+function render() {
+
+    $('grid').replaceChildren();
+
+    $('status').textContent =
+        date() < '2026-12-01'
+        ? 'Die ersten Türchen öffnen sich am 1. Dezember.'
+        : date() > '2027-02-28'
+        ? 'Das Winterevent ist beendet.'
+        : 'Entdecke deine täglichen Überraschungen!';
+
+    for (const n of order) {
+
+        let b = document.createElement('button');
+
+        b.className = 'door';
+
+        b.dataset.n = n;
+
+        b.setAttribute(
+            'aria-label',
+            'Türchen ' + n +
+            (unlocked(n) ? ' verfügbar' : ' gesperrt')
+        );
+
+        b.innerHTML =
+            '<span>✧</span>' +
+            '<strong>' + n + '</strong>' +
+            '<span>' +
+            (unlocked(n) ? '🎁 Öffnen' : '🔒 Gesperrt') +
+            '</span>';
+
+        b.onclick = () => openDoor(n);
+
+        $('grid').append(b);
+
+    }
+}
+
+
+function showField(id,value,prefix = '') {
+
+    const el = $(id);
+
+    const present =
+        value != null &&
+        String(value).trim() !== '';
+
+    el.textContent =
+        present ? prefix + String(value) : '';
+
+    el.hidden = !present;
+
+}
+
+
+function openDoor(n) {
+
+    const d = config.doors?.[n] || {};
+
+    $('heading').textContent = 'Türchen ' + n;
+
+    for (const id of [
+        'type',
+        'description',
+        'task',
+        'conditions',
+        'gift',
+        'reward'
+    ]) {
+        showField(id,'');
+    }
+
+    $('pictureLink').hidden = true;
+    $('pictureLink').removeAttribute('href');
+
+    $('picture').hidden = true;
+    $('picture').removeAttribute('src');
+
+    $('discord').hidden = true;
+    $('discord').removeAttribute('href');
+
+
+    if (!unlocked(n)) {
+
+        showField(
+            'task',
+            date() > '2027-02-28'
+            ? 'Das Event ist beendet.'
+            : 'Dieses Türchen öffnet sich am ' +
+              n + '. Dezember 2026.'
+        );
+
+    } else if (
+        ![
+            'title',
+            'description',
+            'task',
+            'gift',
+            'reward',
+            'image'
+        ].some(k =>
+            d[k] != null &&
+            String(d[k]).trim() !== ''
+        )
+    ) {
+
+        showField(
+            'task',
+            'Der Inhalt wurde noch nicht veröffentlicht. Schau später wieder vorbei.'
+        );
+
+    } else {
+
+        if (d.title) {
+            $('heading').textContent += ' · ' + d.title;
+        }
+
+        showField('type',d.type);
+
+        showField('description',d.description);
+
+        showField('task',d.task);
+
+        showField(
+            'conditions',
+            d.conditions,
+            'Teilnahmebedingungen: '
+        );
+
+        showField(
+            'gift',
+            d.gift,
+            '🎁 Geschenk: '
+        );
+
+
+        if (
+            d.reward != null &&
+            String(d.reward).trim() !== '' &&
+            Number.isFinite(Number(d.reward)) &&
+            Number(d.reward) > 0
+        ) {
+
+            showField('reward',d.reward,'🎁 ');
+
+            $('reward').textContent += ' Winter Tokens';
+
+        }
+
+
+        if (
+            typeof d.image === 'string' &&
+            d.image.trim()
+        ) {
+
+            try {
+
+                const url = new URL(
+                    d.image,
+                    document.baseURI
+                );
+
+                if (
+                    ['http:','https:'].includes(url.protocol)
+                ) {
+
+                    $('pictureLink').href = url.href;
+
+                    $('picture').src = url.href;
+
+                    $('picture').hidden = false;
+
+                    $('pictureLink').hidden = false;
+
+                }
+
+            } catch {}
+
+        }
+
+
+        const link =
+            d.discord === false
+            ? ''
+            : (d.discord || config.discord);
+
+        if (/^https:\/\//i.test(link || '')) {
+
+            $('discord').href = link;
+
+            $('discord').hidden = false;
+
+        }
+
+    }
+
+    $('modal').showModal();
+
+}
+
+
+$('picture').addEventListener('error', () => {
+
+    $('picture').hidden = true;
+
+    $('pictureLink').hidden = true;
+
+});
+
+
+fetch('tasks.json', {
+    cache: 'no-store'
+})
+.then(r => {
+
+    if (!r.ok) throw Error();
+
+    return r.json();
+
+})
+.then(c => {
+
+    config = c;
+
+    render();
+
+})
+.catch(() => render());
+
+
+render();
+
+setInterval(render,60000);
+
+
+for (let i = 0; i < 24; i++) {
+
+    let s = document.createElement('span');
+
+    s.className = 'snow';
+
+    s.textContent = '❄';
+
+    s.style.left = (i * 37 % 100) + '%';
+
+    s.style.animationDuration = (9 + i % 8) + 's';
+
+    s.style.animationDelay = (-i * 1.3) + 's';
+
+    s.style.fontSize = (8 + i % 12) + 'px';
+
+    document.body.append(s);
+
+}
+
+</script>
+
+</body>
+</html>
