@@ -1,1 +1,15 @@
-{"discord":"","doors":{}}
+
+{
+  "discord": "",
+  "doors": {
+    "1": {
+      "title": "Willkommen in Winterhaven",
+      "type": "🎁 Willkommensgeschenk",
+      "description": "Die Adventszeit beginnt! Als kleines Willkommensgeschenk erwartet dich eine liebevoll zusammengestellte Geschenkbox aus Winterhaven. Gefüllt mit winterlichen Leckereien und kleinen Aufmerksamkeiten soll sie dir die kalten Dezembertage versüßen.\n\nInhalt der Box:\n🍪 Weihnachtliche Butterkekse\n🍫 Winterhaven-Trinkschokolade\n🍬 Zwei Zuckerstangen\n🧦 Kuschelige Wintersocken\n✉️ Eine Willkommenskarte von Edmund",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Das Geschenk darf einem frei gewählten Charakter zugeordnet werden.",
+      "gift": "1 × Winterhaven-Willkommensbox",
+      "reward": 10,
+      "image": "door01.png"
+    }
+  }
+}
