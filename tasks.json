@@ -10,6 +10,14 @@
       "gift": "1 × Winterhaven-Willkommensbox",
       "reward": 10,
       "image": "door01.png"
+    },
+    "2": {
+      "title": "Winterhaven-Sammleredition",
+      "type": "❄️ Exklusives Sammlerstück",
+      "description": "Als Erinnerung an die wundervolle Winterzeit erwartet dich das erste Sammlerstück der exklusiven Winterhaven-Sammleredition.\n\nEine filigrane Schneeflocke aus goldfarbenem Metall, verziert mit eisblauen Elementen und einem funkelnden Kristall in ihrer Mitte. Auf der Rückseite befindet sich die Gravur „Winterhaven – 2026“.\n\nVielleicht ist dies erst der Anfang einer ganz besonderen Sammlung …",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Der Sammlerpin darf einem frei gewählten Charakter zugeordnet werden.",
+      "gift": "1 × Sammlerpin Nr. 01 – Winterzauber",
+      "image": "door02.png"
     }
   }
 }
