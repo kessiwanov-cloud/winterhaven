@@ -18,6 +18,15 @@
       "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Der Sammlerpin darf einem frei gewählten Charakter zugeordnet werden.",
       "gift": "1 × Sammlerpin Nr. 01 – Winterzauber",
       "image": "door02.png"
+    },
+    "3": {
+      "title": "Winterhavens Weihnachtsbäckerei",
+      "type": "🍪 Kreativaufgabe",
+      "description": "In Winterhavens Weihnachtsbäckerei duftet es nach Zimt, Vanille und frisch gebackenen Weihnachtskeksen. Überall stehen Schüsseln mit Zuckerguss, bunten Streuseln und verschiedenen Zutaten bereit.\n\nHeute darfst du selbst kreativ werden!",
+      "task": "Entwirf einen individuellen Weihnachtskeks, der zu einem deiner Charaktere passt. Ob niedlich, elegant, chaotisch oder außergewöhnlich – deiner Kreativität sind keine Grenzen gesetzt.\n\nDu kannst deinen Weihnachtskeks als Bild, Zeichnung oder schriftliche Beschreibung einreichen.",
+      "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Ein aktives RP ist nicht erforderlich.",
+      "reward": 10,
+      "image": "door03.png"
     }
   }
 }
