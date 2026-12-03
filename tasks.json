@@ -27,6 +27,15 @@
       "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Ein aktives RP ist nicht erforderlich.",
       "reward": 10,
       "image": "door03.png"
+    },
+    "4": {
+      "title": "Das Geheimnis der vier Geschenke",
+      "type": "🎁 Weihnachtsrätsel",
+      "description": "In der Weihnachtswerkstatt von Winterhaven stehen vier Geschenke nebeneinander.\n\nJedes Geschenk hat eine andere Farbe (Rot, Blau, Grün, Gold) und einen anderen Inhalt (Spieluhr, Buch, Schal, Pralinen).\n\nLeider sind die Beschriftungen verloren gegangen.\n\nDie Hinweise:\n\n1. Das goldene Geschenk steht ganz rechts.\n2. Das rote Geschenk steht unmittelbar links neben dem blauen.\n3. Das grüne Geschenk enthält weder das Buch noch die Spieluhr.\n4. Die Spieluhr befindet sich unmittelbar rechts neben dem Geschenk mit dem Schal.\n5. Das blaue Geschenk enthält keine Spieluhr.\n6. Die Pralinen befinden sich im goldenen Geschenk.",
+      "task": "Finde heraus, in welcher Reihenfolge die Geschenke stehen und was sich in jedem Geschenk befindet.\n\nSende deine vollständige Lösung privat an die Spielleitung.",
+      "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Abgabe ausschließlich per Privatnachricht an die Spielleitung.",
+      "reward": 20,
+      "image": "door04.png"
     }
   }
 }
