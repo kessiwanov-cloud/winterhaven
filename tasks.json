@@ -36,6 +36,74 @@
       "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Abgabe ausschließlich per Privatnachricht an die Spielleitung.",
       "reward": 20,
       "image": "door04.png"
+    },
+    "5": {
+      "title": "Eine geheimnisvolle Nachricht",
+      "type": "📜 Story-Hinweis",
+      "description": "Hinter dem fünften Türchen befindet sich ein altes, leicht vergilbtes Stück Pergament. Die Tinte ist stellenweise verblasst, doch einige Zeilen sind noch lesbar.\n\n„Wenn die Glocke erneut erklingt,\nwerden kleine Wunder erwachen.\nWas längst vergessen scheint,\nist vielleicht niemals wirklich verloren gegangen.“\n\nDas Pergament trägt weder eine Unterschrift noch ein Datum. Woher es stammt, ist unbekannt.",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Das Pergament darf einem frei gewählten Charakter zugeordnet werden.",
+      "gift": "1 × Geheimnisvolles Pergament",
+      "image": "door05.png"
+    },
+    "6": {
+      "title": "Winterhavens Nikolausstiefel",
+      "type": "🎅 Feiertagsgeschenk",
+      "description": "Über Nacht ist vor den Türen in Winterhaven eine kleine Überraschung erschienen. Liebevoll gefüllte Nikolausstiefel warten darauf, entdeckt zu werden.\n\nZwischen all den Süßigkeiten befindet sich eine kleine goldfarbene Glocke. Ihr heller, sanfter Klang erinnert daran, dass selbst die kleinsten Dinge manchmal ein Wunder bewirken können.\n\nInhalt des Nikolausstiefels:\n🍫 Ein Schokoladennikolaus\n🍊 Zwei Mandarinen\n🍪 Eine Tüte hausgemachter Weihnachtskekse\n🍬 Weihnachtliche Pralinen\n🔔 Eine kleine goldfarbene Weihnachtsglocke\n🪙 10 Winter Tokens",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Das Geschenk darf einem frei gewählten Charakter zugeordnet werden.",
+      "gift": "1 × Winterhaven-Nikolausstiefel",
+      "reward": 10,
+      "image": "door06.png"
+    },
+    "7": {
+      "title": "Das Echo der Glocke",
+      "type": "🔔 Story-Kreativaufgabe",
+      "description": "Seit dem letzten Glockenschlag scheint sich etwas in Winterhaven verändert zu haben. Für einen kurzen Augenblick wirkt die Welt ein wenig wärmer, die Lichter ein wenig heller und selbst längst vergessene Hoffnungen scheinen wieder zum Leben zu erwachen.\n\nManchmal braucht es kein großes Wunder. Manchmal genügt ein einziger kleiner Moment.",
+      "task": "Was wäre für deinen Charakter ein kleines Wunder?\n\nVielleicht eine unerwartete Begegnung, die Erfüllung eines Herzenswunsches, eine zweite Chance oder ein Moment vollkommenen Glücks.\n\nBeschreibe dieses persönliche Wunder aus der Sicht deines Charakters. Du kannst dafür einen kurzen Text, eine kleine RP-Szene oder ein Bild mit einer passenden Beschreibung erstellen.",
+      "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Ein aktives RP mit anderen Spielern ist nicht erforderlich.",
+      "reward": 15,
+      "image": "door07.png"
+    },
+    "8": {
+      "title": "Winterhaven-Sammleredition",
+      "type": "🔔 Exklusives Sammlerstück",
+      "description": "Das zweite Sammlerstück der exklusiven Winterhaven-Sammleredition ist erschienen!\n\nEine kunstvoll verzierte goldene Weihnachtsglocke, umgeben von einem dunkelblauen Sternenhimmel. Eine kleine rote Schleife und funkelnde Kristalle vervollständigen das winterliche Motiv.\n\nAuf der Rückseite befindet sich die Gravur „Winterhaven – 2026“.\n\nEin kleines Erinnerungsstück an die besonderen Momente und Wunder dieser Winterzeit.",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Der Sammlerpin darf einem frei gewählten Charakter zugeordnet werden.",
+      "gift": "1 × Sammlerpin Nr. 02 – Klang der Wunder",
+      "image": "door08.png"
+    },
+    "9": {
+      "title": "Weihnachtspost aus Winterhaven",
+      "type": "💌 Kreativaufgabe",
+      "description": "In Winterhaven wurde ein kleiner Weihnachtspoststand eröffnet. Auf den Tischen liegen wunderschön verzierte Briefbögen, winterliche Postkarten, goldene Siegel und bunte Briefumschläge bereit.\n\nDenn manchmal sind ein paar liebevolle Worte wertvoller als jedes Geschenk.",
+      "task": "Verfasse aus der Sicht eines deiner Charaktere eine Weihnachtskarte an einen anderen Charakter.\n\nOb eine liebevolle Botschaft, ein Dankeschön, eine Entschuldigung, ein besonderer Weihnachtswunsch oder ein humorvoller Weihnachtsgruß – du entscheidest, welche Worte du verschenken möchtest.\n\nDie Weihnachtskarte kann als Text oder gestaltetes Bild eingereicht werden. Auf Wunsch darf sie dem Empfänger auch anonym überreicht werden.",
+      "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Ein aktives RP ist nicht erforderlich. Die anonyme Zustellung ist freiwillig.",
+      "reward": 10,
+      "image": "door09.png"
+    },
+    "10": {
+      "title": "Cookie – Das kleine Winterrentier",
+      "type": "🦌 Exklusives Geschenk",
+      "description": "In der Weihnachtswerkstatt von Winterhaven ist ein besonders niedlicher Winterbegleiter entstanden.\n\nInspiriert von den Rentieren Winterhavens wurde mit viel Liebe ein kleines Rentier-Kuscheltier gefertigt. Mit seinem flauschigen braunen Fell, seinem kleinen Geweih und seiner goldenen Weihnachtsglocke bringt Cookie ein Stück Weihnachtszauber in jedes Zuhause.\n\nBesondere Merkmale:\n🧸 Größe: ca. 30 cm\n🤎 Weiches, hellbraunes Plüschfell\n🤍 Cremefarbener Bauch\n✨ Große, liebevolle Knopfaugen\n🧣 Dunkelblauer Schal mit goldener Schneeflocke\n🔔 Kleine goldfarbene Glocke\n🪡 Goldene Jahresstickerei „2026“ an der Hinterpfote",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Das Geschenk darf einem frei gewählten Charakter zugeordnet werden.",
+      "gift": "1 × Cookie – Winterhaven-Rentierkuscheltier",
+      "image": "door10.png"
+    },
+    "11": {
+      "title": "Die verschlüsselte Weihnachtsbotschaft",
+      "type": "🧩 Weihnachtsrätsel",
+      "description": "In der Weihnachtswerkstatt von Winterhaven wurde eine seltsame Nachricht entdeckt. Statt Buchstaben stehen darauf lediglich Zahlen.\n\nDaneben befindet sich ein kleiner handgeschriebener Hinweis:\n\n„Jeder Buchstabe hat seinen Platz. Beginne dort, wo das Alphabet beginnt.“\n\n🔐 Die verschlüsselte Nachricht:\n\n4 – 5 – 18\n26 – 1 – 21 – 2 – 5 – 18\n12 – 9 – 5 – 7 – 20\n9 – 13\n8 – 5 – 18 – 26 – 5 – 14",
+      "task": "Entschlüssle die vollständige Nachricht und sende deine Lösung privat an die Spielleitung.\n\nFür die richtige Lösung erhältst du 20 Winter Tokens.",
+      "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Abgabe ausschließlich per Privatnachricht an die Spielleitung.",
+      "reward": 20,
+      "image": "door11.png"
+    },
+    "12": {
+      "title": "Ein Fragment der Vergangenheit",
+      "type": "📖 Story-Hinweis",
+      "description": "Hinter dem zwölften Türchen befindet sich eine einzelne Seite aus einem alten Tagebuch. Das Papier ist brüchig, die Ränder sind vergilbt und einige Stellen wurden durch Feuchtigkeit unleserlich.\n\nNur ein kleiner Abschnitt ist noch erhalten:\n\n„Sie sagten, die Zeit würde alle Wunden heilen. Doch was geschieht mit jenen, für die die Zeit stehen geblieben ist?\n\nIch erinnere mich an ihr Lachen. An die kleinen Fußspuren im Schnee. An das Versprechen, das ich ihr gegeben habe.\n\nSolange die Glocken erklingen, werde ich nicht vergessen.“\n\nDer Name des Verfassers fehlt. Auch das Datum ist nicht mehr lesbar.",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Das Tagebuchfragment darf einem frei gewählten Charakter zugeordnet werden.",
+      "gift": "1 × Unbekanntes Tagebuchfragment",
+      "image": "door12.png"
     }
   }
 }
