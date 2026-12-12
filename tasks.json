@@ -1,4 +1,3 @@
-
 {
   "discord": "",
   "doors": {
@@ -104,6 +103,74 @@
       "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Das Tagebuchfragment darf einem frei gewählten Charakter zugeordnet werden.",
       "gift": "1 × Unbekanntes Tagebuchfragment",
       "image": "door12.png"
+    },
+    "13": {
+      "title": "Das Licht der Hoffnung",
+      "type": "🕯️ Exklusives Geschenk",
+      "description": "Selbst in der dunkelsten Winternacht genügt manchmal ein kleines Licht, um die Dunkelheit zu vertreiben.\n\nZum dritten Advent erwartet dich eine liebevoll gefertigte Duftkerze aus Winterhaven. Ihr warmer Schein und der sanfte Duft nach Vanille, Zimt und Wintertanne sollen dir Momente der Ruhe und Geborgenheit schenken.\n\nMöge ihr Licht dich durch die kalten Wintertage begleiten.\n\nBesondere Merkmale:\n🕯️ Dunkelblaues Glasgefäß mit goldenen Schneeflocken\n✨ Goldfarbener Deckel\n🤍 Cremefarbenes Kerzenwachs\n🌲 Duft nach Vanille, Zimt und Wintertanne\n🎁 Elegante Geschenkverpackung",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Das Geschenk darf einem frei gewählten Charakter zugeordnet werden.",
+      "gift": "1 × Winterhaven-Duftkerze – Licht der Hoffnung",
+      "image": "door13.png"
+    },
+    "14": {
+      "title": "Das geheimnisvolle Weihnachtswort",
+      "type": "🧩 Bilderrätsel",
+      "description": "In Winterhavens Weihnachtswerkstatt wurde eine geheimnisvolle Nachricht entdeckt. Doch anstelle von Buchstaben besteht sie ausschließlich aus kleinen Bildern.\n\nEdmund vermutet, dass sich dahinter ein winterliches Lösungswort verbirgt. Kannst du das Geheimnis lüften?",
+      "task": "Nimm jeweils den ersten Buchstaben der folgenden Gegenstände und setze sie in der angegebenen Reihenfolge zusammen:\n\n⭐ Stern – 🎄 Christbaum – 🧤 Handschuhe – 🌰 Nuss – 🧊 Eiszapfen – 🦉 Eule – 🦊 Fuchs – 🏮 Laterne – 🍊 Orange – 🤡 Clown – 🕯️ Kerze – 👼 Engel\n\nSende das vollständige Lösungswort per Privatnachricht an die Spielleitung.",
+      "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Abgabe ausschließlich per Privatnachricht an die Spielleitung.",
+      "reward": 15,
+      "image": "door14.png"
+    },
+    "15": {
+      "title": "Winterhaven-Sammleredition",
+      "type": "🏮 Exklusives Sammlerstück",
+      "description": "Das dritte Sammlerstück der exklusiven Winterhaven-Sammleredition ist erschienen!\n\nEine kunstvoll gefertigte goldene Laterne, deren Inneres mit einem bernsteinfarbenen Kristall verziert ist. Kleine Schneeflocken und dunkelblaue Emaille umgeben das Motiv.\n\nAuf der Rückseite befindet sich die Gravur „Winterhaven – 2026“.\n\nDie Laterne symbolisiert Hoffnung, Geborgenheit und das Licht, das uns selbst durch die dunkelsten Winternächte begleitet.",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Der Sammlerpin darf einem frei gewählten Charakter zugeordnet werden.",
+      "gift": "1 × Sammlerpin Nr. 03 – Winterlicht",
+      "image": "door15.png"
+    },
+    "16": {
+      "title": "Eine Kugel voller Weihnachtszauber",
+      "type": "🎨 Kreativaufgabe",
+      "description": "In Winterhavens Weihnachtswerkstatt wurde eine kleine Christbaumkugel-Manufaktur eröffnet. Auf den Werkbänken liegen gläserne Kugeln, funkelnde Kristalle, bunte Farben, goldene Verzierungen und zahlreiche Bastelmaterialien bereit.\n\nJede Weihnachtskugel erzählt ihre eigene Geschichte. Manche erinnern an besondere Erlebnisse, andere spiegeln die Persönlichkeit ihres Besitzers wider.\n\nHeute darfst du deine ganz persönliche Weihnachtskugel gestalten!",
+      "task": "Entwirf eine individuelle Christbaumkugel, die einen deiner Charaktere repräsentiert.\n\nDabei kannst du Folgendes berücksichtigen:\n🎨 Lieblingsfarben deines Charakters\n✨ Persönliche Symbole und Verzierungen\n💭 Besondere Erinnerungen\n❤️ Wünsche, Interessen oder Charaktereigenschaften\n\nDu kannst deine Weihnachtskugel als generiertes Bild, Zeichnung oder schriftliche Beschreibung einreichen.",
+      "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Ein aktives RP ist nicht erforderlich.",
+      "gift": "1 × Selbst gestaltete Christbaumkugel",
+      "reward": 10,
+      "image": "door16.png"
+    },
+    "17": {
+      "title": "Eine verblasste Erinnerung",
+      "type": "📜 Story-Hinweis",
+      "description": "Hinter dem siebzehnten Türchen befindet sich eine alte, vergilbte Fotografie.\n\nSie zeigt ein kleines Mädchen in einem winterlichen Kleid, das vor einer verschneiten Glockengießerei steht. In ihren Händen hält sie eine kleine Weihnachtsglocke. Neben ihr ist ein Mann zu erkennen, dessen Gesicht durch eine beschädigte Stelle auf der Fotografie nicht mehr sichtbar ist.\n\nAuf der Rückseite stehen einige handgeschriebene Worte:\n\n„Für all die Weihnachtsfeste, die noch vor uns liegen. Mögest du niemals vergessen, wie sehr du geliebt wirst.“\n\nEin Name oder Datum ist nicht vorhanden. Dennoch scheint diese Fotografie einst jemandem sehr viel bedeutet zu haben.",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Die Fotografie darf einem frei gewählten Charakter zugeordnet werden.",
+      "gift": "1 × Alte Fotografie",
+      "image": "door17.png"
+    },
+    "18": {
+      "title": "Das winterliche Würfelglück",
+      "type": "🎲 Minispiel",
+      "description": "Auf dem Weihnachtsmarkt von Winterhaven wurde ein kleiner Spielstand eröffnet. Auf einem dunkelblauen Samtkissen liegen zwei goldene Würfel, deren Augen wie kleine Schneeflocken aussehen.\n\nDer Standbesitzer lädt jeden Besucher dazu ein, sein Weihnachtsglück auf die Probe zu stellen.\n\nVielleicht ist das Glück heute auf deiner Seite?",
+      "task": "Würfle einmal mit 2W6 im dafür vorgesehenen Discord-Würfelkanal. Die Summe deiner beiden Würfel bestimmt deine Belohnung.\n\n🎲 2–4: 5 Winter Tokens\n🎲 5–7: 10 Winter Tokens\n🎲 8–10: 15 Winter Tokens\n🎲 11–12: 20 Winter Tokens\n\nJeder Teilnehmer gewinnt etwas!",
+      "conditions": "Freiwillige Teilnahme. Nur ein Würfelversuch pro Spieler. Das Ergebnis darf nicht wiederholt werden. Ein aktives RP ist nicht erforderlich.",
+      "image": "door18.png"
+    },
+    "19": {
+      "title": "Ein Licht für die Ewigkeit",
+      "type": "🏮 Exklusives Eventgeschenk",
+      "description": "Heute erstrahlt Winterhaven im Glanz tausender Lichter. Unzählige Laternen erhellen die verschneiten Wege und verwandeln den Winterpark in einen märchenhaften Ort.\n\nAnlässlich dieser besonderen Nacht erhältst du eine handgefertigte Wunschlaterne. Ihr warmes Licht soll dich daran erinnern, dass selbst in der tiefsten Dunkelheit ein Funken Hoffnung bestehen bleibt.\n\nBesondere Merkmale:\n🏮 Größe: ca. 20 cm\n✨ Antikgoldener Metallrahmen\n💙 Dunkelblaue Glaselemente\n❄️ Filigrane Sternen- und Schneeflockenmotive\n🕯️ Warmweißes Licht\n📜 Kleiner Anhänger für einen persönlichen Wunsch\n🌟 Gravur „Nacht der tausend Lichter – 2026“",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Das Geschenk darf einem frei gewählten Charakter zugeordnet werden. Eine Teilnahme an der Sonderveranstaltung ist nicht erforderlich.",
+      "gift": "1 × Winterhaven-Wunschlaterne",
+      "image": "door19.png"
+    },
+    "20": {
+      "title": "Das verschwundene Weihnachtswort",
+      "type": "🧩 Weihnachtsrätsel",
+      "description": "In der Weihnachtswerkstatt von Winterhaven herrscht Aufregung. Auf einem alten Pergament wurde ein besonderes Weihnachtswort entdeckt, doch seine Buchstaben sind völlig durcheinandergeraten.\n\nEdmund hat versucht, das Geheimnis zu entschlüsseln, und dabei fünf kleine Hinweise hinterlassen.\n\nKannst du das verschwundene Wort wiederherstellen?",
+      "task": "Bringe die folgenden Buchstaben in die richtige Reihenfolge:\n\nZ – A – H – W – R – E – T – U – C – B – S – E – I – A – N – H\n\nDie fünf Hinweise:\n\n1. Man kann mich nicht kaufen.\n2. Ich kann selbst die dunkelsten Tage erhellen.\n3. Besonders im Dezember bin ich überall zu spüren.\n4. Ich bestehe aus zwei zusammengesetzten Wörtern.\n5. Selbst Erwachsene können mich wiederentdecken.\n\nVerwende die Buchstaben aus diesem Aufgabentext. Sende das vollständige Lösungswort per Privatnachricht an die Spielleitung.",
+      "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Abgabe ausschließlich per Privatnachricht an die Spielleitung.",
+      "reward": 20,
+      "image": "door20.png"
     }
   }
 }
