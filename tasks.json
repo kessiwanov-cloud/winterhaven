@@ -1,99 +1,3 @@
-{
-  "discord": "",
-  "doors": {
-    "1": {
-      "title": "Willkommen in Winterhaven",
-      "type": "🎁 Willkommensgeschenk",
-      "description": "Die Adventszeit beginnt! Als kleines Willkommensgeschenk erwartet dich eine liebevoll zusammengestellte Geschenkbox aus Winterhaven. Gefüllt mit winterlichen Leckereien und kleinen Aufmerksamkeiten soll sie dir die kalten Dezembertage versüßen.\n\nInhalt der Box:\n🍪 Weihnachtliche Butterkekse\n🍫 Winterhaven-Trinkschokolade\n🍬 Zwei Zuckerstangen\n🧦 Kuschelige Wintersocken\n✉️ Eine Willkommenskarte von Edmund",
-      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Das Geschenk darf einem frei gewählten Charakter zugeordnet werden.",
-      "gift": "1 × Winterhaven-Willkommensbox",
-      "reward": 10,
-      "image": "door01.png"
-    },
-    "2": {
-      "title": "Winterhaven-Sammleredition",
-      "type": "❄️ Exklusives Sammlerstück",
-      "description": "Als Erinnerung an die wundervolle Winterzeit erwartet dich das erste Sammlerstück der exklusiven Winterhaven-Sammleredition.\n\nEine filigrane Schneeflocke aus goldfarbenem Metall, verziert mit eisblauen Elementen und einem funkelnden Kristall in ihrer Mitte. Auf der Rückseite befindet sich die Gravur „Winterhaven – 2026“.\n\nVielleicht ist dies erst der Anfang einer ganz besonderen Sammlung …",
-      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Der Sammlerpin darf einem frei gewählten Charakter zugeordnet werden.",
-      "gift": "1 × Sammlerpin Nr. 01 – Winterzauber",
-      "image": "door02.png"
-    },
-    "3": {
-      "title": "Winterhavens Weihnachtsbäckerei",
-      "type": "🍪 Kreativaufgabe",
-      "description": "In Winterhavens Weihnachtsbäckerei duftet es nach Zimt, Vanille und frisch gebackenen Weihnachtskeksen. Überall stehen Schüsseln mit Zuckerguss, bunten Streuseln und verschiedenen Zutaten bereit.\n\nHeute darfst du selbst kreativ werden!",
-      "task": "Entwirf einen individuellen Weihnachtskeks, der zu einem deiner Charaktere passt. Ob niedlich, elegant, chaotisch oder außergewöhnlich – deiner Kreativität sind keine Grenzen gesetzt.\n\nDu kannst deinen Weihnachtskeks als Bild, Zeichnung oder schriftliche Beschreibung einreichen.",
-      "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Ein aktives RP ist nicht erforderlich.",
-      "reward": 10,
-      "image": "door03.png"
-    },
-    "4": {
-      "title": "Das Geheimnis der vier Geschenke",
-      "type": "🎁 Weihnachtsrätsel",
-      "description": "In der Weihnachtswerkstatt von Winterhaven stehen vier Geschenke nebeneinander.\n\nJedes Geschenk hat eine andere Farbe (Rot, Blau, Grün, Gold) und einen anderen Inhalt (Spieluhr, Buch, Schal, Pralinen).\n\nLeider sind die Beschriftungen verloren gegangen.\n\nDie Hinweise:\n\n1. Das goldene Geschenk steht ganz rechts.\n2. Das rote Geschenk steht unmittelbar links neben dem blauen.\n3. Das grüne Geschenk enthält weder das Buch noch die Spieluhr.\n4. Die Spieluhr befindet sich unmittelbar rechts neben dem Geschenk mit dem Schal.\n5. Das blaue Geschenk enthält keine Spieluhr.\n6. Die Pralinen befinden sich im goldenen Geschenk.",
-      "task": "Finde heraus, in welcher Reihenfolge die Geschenke stehen und was sich in jedem Geschenk befindet.\n\nSende deine vollständige Lösung privat an die Spielleitung.",
-      "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Abgabe ausschließlich per Privatnachricht an die Spielleitung.",
-      "reward": 20,
-      "image": "door04.png"
-    },
-    "5": {
-      "title": "Eine geheimnisvolle Nachricht",
-      "type": "📜 Story-Hinweis",
-      "description": "Hinter dem fünften Türchen befindet sich ein altes, leicht vergilbtes Stück Pergament. Die Tinte ist stellenweise verblasst, doch einige Zeilen sind noch lesbar.\n\n„Wenn die Glocke erneut erklingt,\nwerden kleine Wunder erwachen.\nWas längst vergessen scheint,\nist vielleicht niemals wirklich verloren gegangen.“\n\nDas Pergament trägt weder eine Unterschrift noch ein Datum. Woher es stammt, ist unbekannt.",
-      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Das Pergament darf einem frei gewählten Charakter zugeordnet werden.",
-      "gift": "1 × Geheimnisvolles Pergament",
-      "image": "door05.png"
-    },
-    "6": {
-      "title": "Winterhavens Nikolausstiefel",
-      "type": "🎅 Feiertagsgeschenk",
-      "description": "Über Nacht ist vor den Türen in Winterhaven eine kleine Überraschung erschienen. Liebevoll gefüllte Nikolausstiefel warten darauf, entdeckt zu werden.\n\nZwischen all den Süßigkeiten befindet sich eine kleine goldfarbene Glocke. Ihr heller, sanfter Klang erinnert daran, dass selbst die kleinsten Dinge manchmal ein Wunder bewirken können.\n\nInhalt des Nikolausstiefels:\n🍫 Ein Schokoladennikolaus\n🍊 Zwei Mandarinen\n🍪 Eine Tüte hausgemachter Weihnachtskekse\n🍬 Weihnachtliche Pralinen\n🔔 Eine kleine goldfarbene Weihnachtsglocke\n🪙 10 Winter Tokens",
-      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Das Geschenk darf einem frei gewählten Charakter zugeordnet werden.",
-      "gift": "1 × Winterhaven-Nikolausstiefel",
-      "reward": 10,
-      "image": "door06.png"
-    },
-    "7": {
-      "title": "Das Echo der Glocke",
-      "type": "🔔 Story-Kreativaufgabe",
-      "description": "Seit dem letzten Glockenschlag scheint sich etwas in Winterhaven verändert zu haben. Für einen kurzen Augenblick wirkt die Welt ein wenig wärmer, die Lichter ein wenig heller und selbst längst vergessene Hoffnungen scheinen wieder zum Leben zu erwachen.\n\nManchmal braucht es kein großes Wunder. Manchmal genügt ein einziger kleiner Moment.",
-      "task": "Was wäre für deinen Charakter ein kleines Wunder?\n\nVielleicht eine unerwartete Begegnung, die Erfüllung eines Herzenswunsches, eine zweite Chance oder ein Moment vollkommenen Glücks.\n\nBeschreibe dieses persönliche Wunder aus der Sicht deines Charakters. Du kannst dafür einen kurzen Text, eine kleine RP-Szene oder ein Bild mit einer passenden Beschreibung erstellen.",
-      "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Ein aktives RP mit anderen Spielern ist nicht erforderlich.",
-      "reward": 15,
-      "image": "door07.png"
-    },
-    "8": {
-      "title": "Winterhaven-Sammleredition",
-      "type": "🔔 Exklusives Sammlerstück",
-      "description": "Das zweite Sammlerstück der exklusiven Winterhaven-Sammleredition ist erschienen!\n\nEine kunstvoll verzierte goldene Weihnachtsglocke, umgeben von einem dunkelblauen Sternenhimmel. Eine kleine rote Schleife und funkelnde Kristalle vervollständigen das winterliche Motiv.\n\nAuf der Rückseite befindet sich die Gravur „Winterhaven – 2026“.\n\nEin kleines Erinnerungsstück an die besonderen Momente und Wunder dieser Winterzeit.",
-      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Der Sammlerpin darf einem frei gewählten Charakter zugeordnet werden.",
-      "gift": "1 × Sammlerpin Nr. 02 – Klang der Wunder",
-      "image": "door08.png"
-    },
-    "9": {
-      "title": "Weihnachtspost aus Winterhaven",
-      "type": "💌 Kreativaufgabe",
-      "description": "In Winterhaven wurde ein kleiner Weihnachtspoststand eröffnet. Auf den Tischen liegen wunderschön verzierte Briefbögen, winterliche Postkarten, goldene Siegel und bunte Briefumschläge bereit.\n\nDenn manchmal sind ein paar liebevolle Worte wertvoller als jedes Geschenk.",
-      "task": "Verfasse aus der Sicht eines deiner Charaktere eine Weihnachtskarte an einen anderen Charakter.\n\nOb eine liebevolle Botschaft, ein Dankeschön, eine Entschuldigung, ein besonderer Weihnachtswunsch oder ein humorvoller Weihnachtsgruß – du entscheidest, welche Worte du verschenken möchtest.\n\nDie Weihnachtskarte kann als Text oder gestaltetes Bild eingereicht werden. Auf Wunsch darf sie dem Empfänger auch anonym überreicht werden.",
-      "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Ein aktives RP ist nicht erforderlich. Die anonyme Zustellung ist freiwillig.",
-      "reward": 10,
-      "image": "door09.png"
-    },
-    "10": {
-      "title": "Cookie – Das kleine Winterrentier",
-      "type": "🦌 Exklusives Geschenk",
-      "description": "In der Weihnachtswerkstatt von Winterhaven ist ein besonders niedlicher Winterbegleiter entstanden.\n\nInspiriert von den Rentieren Winterhavens wurde mit viel Liebe ein kleines Rentier-Kuscheltier gefertigt. Mit seinem flauschigen braunen Fell, seinem kleinen Geweih und seiner goldenen Weihnachtsglocke bringt Cookie ein Stück Weihnachtszauber in jedes Zuhause.\n\nBesondere Merkmale:\n🧸 Größe: ca. 30 cm\n🤎 Weiches, hellbraunes Plüschfell\n🤍 Cremefarbener Bauch\n✨ Große, liebevolle Knopfaugen\n🧣 Dunkelblauer Schal mit goldener Schneeflocke\n🔔 Kleine goldfarbene Glocke\n🪡 Goldene Jahresstickerei „2026“ an der Hinterpfote",
-      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Das Geschenk darf einem frei gewählten Charakter zugeordnet werden.",
-      "gift": "1 × Cookie – Winterhaven-Rentierkuscheltier",
-      "image": "door10.png"
-    },
-    "11": {
-      "title": "Die verschlüsselte Weihnachtsbotschaft",
-      "type": "🧩 Weihnachtsrätsel",
-      "description": "In der Weihnachtswerkstatt von Winterhaven wurde eine seltsame Nachricht entdeckt. Statt Buchstaben stehen darauf lediglich Zahlen.\n\nDaneben befindet sich ein kleiner handgeschriebener Hinweis:\n\n„Jeder Buchstabe hat seinen Platz. Beginne dort, wo das Alphabet beginnt.“\n\n🔐 Die verschlüsselte Nachricht:\n\n4 – 5 – 18\n26 – 1 – 21 – 2 – 5 – 18\n12 – 9 – 5 – 7 – 20\n9 – 13\n8 – 5 – 18 – 26 – 5 – 14",
-      "task": "Entschlüssle die vollständige Nachricht und sende deine Lösung privat an die Spielleitung.\n\nFür die richtige Lösung erhältst du 20 Winter Tokens.",
-      "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Abgabe ausschließlich per Privatnachricht an die Spielleitung.",
-      "reward": 20,
       "image": "door11.png"
     },
     "12": {
@@ -171,6 +75,39 @@
       "conditions": "Freiwillige Teilnahme. Einmal pro Spieler abschließbar. Abgabe ausschließlich per Privatnachricht an die Spielleitung.",
       "reward": 20,
       "image": "door20.png"
+    },
+    "21": {
+      "title": "Winterhaven-Sammleredition",
+      "type": "🌟 Exklusives Sammlerstück",
+      "description": "Das vierte und letzte Sammlerstück der exklusiven Winterhaven-Sammleredition ist erschienen!\n\nEin filigraner, achtzackiger Weihnachtsstern aus goldfarbenem Metall, dessen Mitte ein funkelnder, eisblauer Kristall schmückt. Kleine weiße Kristalle und dunkelblaue Emaille vervollständigen das elegante Motiv.\n\nAuf der Rückseite befindet sich die Gravur „Winterhaven – 2026“.\n\nDer Stern symbolisiert Zusammenhalt, Freundschaft und die Hoffnung auf eine wundervolle gemeinsame Zukunft.\n\nMit diesem Sammlerpin ist die Winterhaven-Sammleredition vollständig.",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Der Sammlerpin darf einem frei gewählten Charakter zugeordnet werden.",
+      "gift": "1 × Sammlerpin Nr. 04 – Stern der Weihnacht",
+      "image": "door21.png"
+    },
+    "22": {
+      "title": "Ein Versprechen im Schnee",
+      "type": "📜 Story-Hinweis",
+      "description": "Hinter dem zweiundzwanzigsten Türchen befindet sich ein alter Brief. Das Papier ist vergilbt und das dunkelblaue Wachssiegel bereits zerbrochen.\n\nDie Handschrift wirkt unruhig, als hätte der Verfasser lange nach den richtigen Worten gesucht.\n\n„Ich wünschte, ich könnte die Zeit zurückdrehen. Noch einmal mit dir durch den Schnee laufen, deinem Lachen lauschen und gemeinsam auf das Weihnachtsfest warten.\n\nIch habe dir versprochen, dass du niemals vergessen wirst. Und dieses Versprechen werde ich halten.\n\nVielleicht werden die Glocken eines Tages wieder für uns beide erklingen.“\n\nDer Brief wurde offenbar niemals verschickt.",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Der Brief darf einem frei gewählten Charakter zugeordnet werden.",
+      "gift": "1 × Alter handgeschriebener Brief",
+      "image": "door22.png"
+    },
+    "23": {
+      "title": "Winterhavens Kuschelzauber",
+      "type": "🎁 Exklusives Geschenk",
+      "description": "Die letzten Weihnachtsvorbereitungen laufen auf Hochtouren. Überall werden Geschenke verpackt, Weihnachtsbäume geschmückt und festliche Leckereien vorbereitet.\n\nDoch zwischen all dem Trubel sollte auch ein wenig Zeit für Ruhe und Geborgenheit bleiben.\n\nDeshalb erwartet dich heute eine liebevoll zusammengestellte Wohlfühlbox aus Winterhaven.\n\nInhalt der Geschenkbox:\n🛏️ Flauschige dunkelblaue Kuscheldecke mit goldenen Schneeflocken\n☕ Weihnachtliche Keramiktasse\n🍫 Heiße Schokolade mit Mini-Marshmallows\n🧸 Kuschelige Wärmflasche im Schneemann-Design\n🍪 Hausgemachte Zimtsterne\n🍵 Winterlicher Vanille-Zimt-Tee\n✉️ Eine kleine Weihnachtsgrußkarte",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Die Geschenkbox darf einem frei gewählten Charakter zugeordnet werden.",
+      "gift": "1 × Winterhaven-Wohlfühlbox",
+      "image": "door23.png"
+    },
+    "24": {
+      "title": "Das Wunder von Winterhaven",
+      "type": "🌟 Exklusives Weihnachtsfinale",
+      "description": "Vierundzwanzig Tage voller kleiner Überraschungen, geheimnisvoller Botschaften, winterlicher Abenteuer und wundervoller Erinnerungen liegen hinter uns.\n\nHeute erstrahlt Winterhaven in seinem schönsten Glanz. Die Straßen sind festlich geschmückt, die Weihnachtsglocken erklingen und überall liegt der Zauber der Weihnacht in der Luft.\n\nAnlässlich dieses besonderen Tages erhältst du ein exklusives Erinnerungsstück, das dich noch lange an diese gemeinsame Weihnachtszeit erinnern soll.\n\nEine kunstvoll gefertigte Spieluhr stellt eine Miniatur von Winterhaven dar.\n\n🏘️ Verschneite Miniaturhäuser\n🎄 Ein festlich geschmückter Weihnachtsbaum\n🔔 Ein kleiner goldener Glockenturm\n🦌 Zwei kleine Rentiere\n✨ Warm leuchtende Fenster\n🌌 Dunkelblauer Sockel mit goldenen Verzierungen\n🎶 Eine sanfte Weihnachtsmelodie\n🪙 Gravur „Winterhaven – Christmas 2026“\n\nWird die Spieluhr aufgezogen, dreht sich die kleine Winterlandschaft langsam zur Musik.",
+      "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Die Spieluhr darf einem frei gewählten Charakter zugeordnet werden. Eine Teilnahme am Christmas Ball ist nicht erforderlich.",
+      "gift": "1 × Winterhaven-Weihnachtsspieluhr",
+      "reward": 30,
+      "image": "door24.png"
     }
   }
 }
