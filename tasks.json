@@ -178,7 +178,7 @@
       "description": "Das vierte und letzte Sammlerstück der exklusiven Winterhaven-Sammleredition ist erschienen!\n\nEin filigraner, achtzackiger Weihnachtsstern aus goldfarbenem Metall, dessen Mitte ein funkelnder, eisblauer Kristall schmückt. Kleine weiße Kristalle und dunkelblaue Emaille vervollständigen das elegante Motiv.\n\nAuf der Rückseite befindet sich die Gravur „Winterhaven – 2026“.\n\nDer Stern symbolisiert Zusammenhalt, Freundschaft und die Hoffnung auf eine wundervolle gemeinsame Zukunft.\n\nMit diesem Sammlerpin ist die Winterhaven-Sammleredition vollständig.",
       "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Der Sammlerpin darf einem frei gewählten Charakter zugeordnet werden.",
       "gift": "1 × Sammlerpin Nr. 04 – Stern der Weihnacht",
-      "image": "door21.png"
+      "image": "door23.png"
     },
     "22": {
       "title": "Ein Versprechen im Schnee",
@@ -186,7 +186,7 @@
       "description": "Hinter dem zweiundzwanzigsten Türchen befindet sich ein alter Brief. Das Papier ist vergilbt und das dunkelblaue Wachssiegel bereits zerbrochen.\n\nDie Handschrift wirkt unruhig, als hätte der Verfasser lange nach den richtigen Worten gesucht.\n\n„Ich wünschte, ich könnte die Zeit zurückdrehen. Noch einmal mit dir durch den Schnee laufen, deinem Lachen lauschen und gemeinsam auf das Weihnachtsfest warten.\n\nIch habe dir versprochen, dass du niemals vergessen wirst. Und dieses Versprechen werde ich halten.\n\nVielleicht werden die Glocken eines Tages wieder für uns beide erklingen.“\n\nDer Brief wurde offenbar niemals verschickt.",
       "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Der Brief darf einem frei gewählten Charakter zugeordnet werden.",
       "gift": "1 × Alter handgeschriebener Brief",
-      "image": "door22.png"
+      "image": "door24.png"
     },
     "23": {
       "title": "Winterhavens Kuschelzauber",
@@ -194,7 +194,7 @@
       "description": "Die letzten Weihnachtsvorbereitungen laufen auf Hochtouren. Überall werden Geschenke verpackt, Weihnachtsbäume geschmückt und festliche Leckereien vorbereitet.\n\nDoch zwischen all dem Trubel sollte auch ein wenig Zeit für Ruhe und Geborgenheit bleiben.\n\nDeshalb erwartet dich heute eine liebevoll zusammengestellte Wohlfühlbox aus Winterhaven.\n\nInhalt der Geschenkbox:\n🛏️ Flauschige dunkelblaue Kuscheldecke mit goldenen Schneeflocken\n☕ Weihnachtliche Keramiktasse\n🍫 Heiße Schokolade mit Mini-Marshmallows\n🧸 Kuschelige Wärmflasche im Schneemann-Design\n🍪 Hausgemachte Zimtsterne\n🍵 Winterlicher Vanille-Zimt-Tee\n✉️ Eine kleine Weihnachtsgrußkarte",
       "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Die Geschenkbox darf einem frei gewählten Charakter zugeordnet werden.",
       "gift": "1 × Winterhaven-Wohlfühlbox",
-      "image": "door23.png"
+      "image": "door22.png"
     },
     "24": {
       "title": "Das Wunder von Winterhaven",
@@ -203,7 +203,7 @@
       "conditions": "Keine Aufgabe erforderlich. Einmal pro Spieler beanspruchbar. Die Spieluhr darf einem frei gewählten Charakter zugeordnet werden. Eine Teilnahme am Christmas Ball ist nicht erforderlich.",
       "gift": "1 × Winterhaven-Weihnachtsspieluhr",
       "reward": 30,
-      "image": "door24.png"
+      "image": "door21.png"
     }
   }
 }
